@@ -1,0 +1,17 @@
+{
+  "env": {
+    "browser": true,
+    "es2021": true
+  },
+  "extends": "eslint:recommended",
+  "plugins": ["html"],
+  "rules": {
+    "no-unused-vars": "warn",
+    "no-undef": "warn"
+  },
+  "globals": {
+    "THREE": "readonly",
+    "gsap": "readonly",
+    "ScrollTrigger": "readonly"
+  }
+}
